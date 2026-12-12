@@ -1,0 +1,7 @@
+# Provenance
+
+Downloaded 2026-12-12 from https://storage.googleapis.com/political-csv/google-political-ads-transparency-bundle.zip (no key or login; 315,808,226 bytes; SHA-256 in `sources.json`). `google-political-ads-updated.csv` in the bundle says the data were updated 2026-12-12 12:03:12 Pacific time. The bundle (3.3 GB unzipped, mostly per-ad files) is not stored; its README and update stamp are, unchanged. Only `google-political-ads-advertiser-weekly-spend.csv` (34 MB; checksum in `sources.json`) is used.
+
+Rebuild: unzip that file from the bundle and run `python3 scripts/build.py google-political-ads-advertiser-weekly-spend.csv`. A re-download will not reproduce these figures exactly: Google updates the bundle weekly and drops data older than seven years.
+
+`scripts/build.py` sums each advertiser's weekly spending by country (the bundle reports each country in its own currency column; one row in 327,940 has spending in two currencies and counts in both) for weeks starting on or after 2020-01-01. Weeks before that are left out because the seven-year retention has already removed most of 2018-2019 (US spending in the file is under $1 million for the whole of 2018). Months are the month the week starts in. The EUR and other EU currency columns are all zero (Google removed EU data in 2025). Checks: unique country-weeks, US total within $2-6 billion, monthly and weekly US totals equal.

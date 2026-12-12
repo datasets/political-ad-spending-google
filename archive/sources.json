@@ -1,0 +1,27 @@
+[
+  {
+    "file": "(not stored) google-political-ads-transparency-bundle.zip",
+    "url": "https://storage.googleapis.com/political-csv/google-political-ads-transparency-bundle.zip",
+    "retrieved": "2026-12-12",
+    "bytes": 315808226,
+    "sha256": "d06f174b1b314f90aaafcf46c4aab65acd9d3ad2bf57996e16e2d96984353cb5",
+    "last_modified": "Sat, 12 Dec 2026 20:52:23 GMT"
+  },
+  {
+    "file": "(not stored) google-political-ads-advertiser-weekly-spend.csv (inside the bundle)",
+    "bytes": 34250789,
+    "sha256": "a823d39f101c181712bc5eeb9049de791b1804113f16bcca86ff18260fbd2fa5"
+  },
+  {
+    "file": "google-political-ads-README.txt",
+    "note": "from the bundle, unchanged",
+    "bytes": 19580,
+    "sha256": "3d8339b68766e56b839316fbd31fee1af26c84ae2f8447944fc20fc60ce1e349"
+  },
+  {
+    "file": "google-political-ads-updated.csv",
+    "note": "from the bundle, unchanged",
+    "bytes": 50,
+    "sha256": "7f2c7c6b9cc258107a421ab3709b92c50d99c1cc13d4a98da06ea6c435bf2ae1"
+  }
+]

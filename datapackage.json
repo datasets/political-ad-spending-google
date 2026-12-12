@@ -1,0 +1,330 @@
+{
+  "name": "political-ad-spending-google",
+  "title": "Election Ad Spending on Google, by Country and Week, 2020-2026",
+  "status": "structured",
+  "description": "Election ads on Google in the United States cost $1.27 billion in 2026, more than in the 2024 presidential year ($842 million) and over three times the 2022 midterms ($367 million). The biggest advertiser in 2026 was the prediction market Kalshi, at $124 million. Weekly and monthly spending by country from Google's Political Ads Transparency Report, January 2020 to the snapshot of 12 December 2026, with the top advertisers in each country.",
+  "version": "2026.12.12",
+  "keywords": [
+    "political ad spending",
+    "election ad spending Google",
+    "Google political ads transparency report",
+    "US midterm 2026 ad spending",
+    "digital political advertising",
+    "YouTube political ads spending",
+    "Kalshi political ads",
+    "election ads by country",
+    "political advertising India Google"
+  ],
+  "licenses": [
+    {
+      "name": "other-closed",
+      "title": "Google Ads Transparency Center Additional Terms: use for information or research purposes; do not sell or monetize the information. The bundle itself states no licence. Credit: Google Political Ads Transparency Report.",
+      "path": "https://adstransparency.google.com/terms"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google, Political Advertising Transparency Report: data bundle (google-political-ads-transparency-bundle.zip), data updated 12 December 2026",
+      "path": "https://storage.googleapis.com/political-csv/google-political-ads-transparency-bundle.zip"
+    },
+    {
+      "title": "Google Ads Transparency Center: political ads",
+      "path": "https://adstransparency.google.com/political"
+    },
+    {
+      "title": "Google, Update to Political Content policy (September 2025)",
+      "path": "https://support.google.com/adspolicy/answer/16409999"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "monthly-spend",
+      "path": "data/monthly-spend.csv",
+      "title": "Election ad spending on Google by country and month",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "month"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "First day of the month. Weeks are assigned to the month in which they start."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the country where the election ads ran."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "Currency Google reports that country's spending in (USD for the United States, INR for India and so on)."
+          },
+          {
+            "name": "spend",
+            "type": "number",
+            "description": "Spending on election ads in the country's currency, summed over all verified advertisers and weeks starting in the month."
+          },
+          {
+            "name": "spend_millions",
+            "type": "number",
+            "description": "The same, in millions of the country's currency."
+          }
+        ]
+      }
+    },
+    {
+      "name": "weekly-spend",
+      "path": "data/weekly-spend.csv",
+      "title": "Election ad spending on Google by country and week",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "week_start"
+        ],
+        "fields": [
+          {
+            "name": "week_start",
+            "type": "date",
+            "description": "Sunday that starts the week (Google's weeks run Sunday to Saturday)."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the country where the election ads ran."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "Currency Google reports that country's spending in (USD for the United States, INR for India and so on)."
+          },
+          {
+            "name": "spend",
+            "type": "number",
+            "description": "Spending on election ads that week in the country's currency, summed over advertisers. Google rounds each advertiser's weekly spend (US: to the nearest $100)."
+          },
+          {
+            "name": "advertisers",
+            "type": "integer",
+            "description": "Number of advertisers with spending that week."
+          }
+        ]
+      }
+    },
+    {
+      "name": "top-advertisers",
+      "path": "data/top-advertisers.csv",
+      "title": "Top 25 advertisers in each country by spending, January 2020 to December 2026",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "rank"
+        ],
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the country where the election ads ran."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "Currency Google reports that country's spending in (USD for the United States, INR for India and so on)."
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank by spending in that country, 1 = highest."
+          },
+          {
+            "name": "advertiser_id",
+            "type": "string",
+            "description": "Google's advertiser ID."
+          },
+          {
+            "name": "advertiser",
+            "type": "string",
+            "description": "Advertiser name as verified by Google."
+          },
+          {
+            "name": "spend",
+            "type": "number",
+            "description": "Spending on election ads in that country, January 2020 to December 2026, in the country's currency."
+          },
+          {
+            "name": "share_of_country_pct",
+            "type": "number",
+            "description": "Share of all election ad spending in that country over the same period, %."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "us-monthly",
+      "title": "US election ads on Google cost $1.27 billion in 2026, three times the 2022 midterms",
+      "description": "Monthly spending on election ads served through Google (Search, YouTube and partner sites) in the United States, $ million, January 2020 to the 12 December 2026 snapshot. Weeks are counted in the month they start. Google Political Ads Transparency Report.",
+      "resources": [
+        "monthly-spend"
+      ],
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 52,
+        "dateFields": [
+          "month"
+        ],
+        "x": {
+          "type": "utc",
+          "label": null,
+          "tickFormat": "%Y"
+        },
+        "y": {
+          "label": "$ million a month",
+          "grid": true,
+          "domain": [
+            0,
+            520
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "data": {
+              "resource": "monthly-spend"
+            },
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "US"
+              }
+            ],
+            "x": "month",
+            "y": "spend_millions",
+            "fill": "#1d4ed8",
+            "fillOpacity": 0.25
+          },
+          {
+            "type": "line",
+            "data": {
+              "resource": "monthly-spend"
+            },
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "US"
+              }
+            ],
+            "x": "month",
+            "y": "spend_millions",
+            "stroke": "#1d4ed8",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "dateFields": [
+              "d"
+            ],
+            "staticData": [
+              {
+                "d": "2020-10-01",
+                "v": 194,
+                "t": "Oct 2020: $194m"
+              }
+            ],
+            "x": "d",
+            "y": "v",
+            "text": "t",
+            "dy": -8
+          },
+          {
+            "type": "text",
+            "dateFields": [
+              "d"
+            ],
+            "staticData": [
+              {
+                "d": "2022-10-01",
+                "v": 145,
+                "t": "Oct 2022: $145m"
+              }
+            ],
+            "x": "d",
+            "y": "v",
+            "text": "t",
+            "dy": -8
+          },
+          {
+            "type": "text",
+            "dateFields": [
+              "d"
+            ],
+            "staticData": [
+              {
+                "d": "2024-10-01",
+                "v": 318,
+                "t": "Oct 2024: $318m"
+              }
+            ],
+            "x": "d",
+            "y": "v",
+            "text": "t",
+            "dy": -8
+          },
+          {
+            "type": "text",
+            "dateFields": [
+              "d"
+            ],
+            "staticData": [
+              {
+                "d": "2026-10-01",
+                "v": 488,
+                "t": "Oct 2026: $488m"
+              }
+            ],
+            "x": "d",
+            "y": "v",
+            "text": "t",
+            "dy": -8,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}
