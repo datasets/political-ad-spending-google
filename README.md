@@ -4,7 +4,7 @@ Election ads shown through Google in the United States cost $1.27 billion in 202
 
 - **2026 was the biggest year yet.** US spending was $578 million in 2020, $367 million in 2022, $842 million in 2024 and $1.27 billion in 2026. The busiest week was the one starting 25 October 2026: $174 million from 3,372 advertisers. More advertisers took part too: 6,292 in 2026 against 4,375 in 2022.
 - **Prediction markets became big election advertisers.** Kalshi spent $124 million on election ads in 2026, against less than $1 million in 2024; over the whole of 2020-2026 it is the largest US advertiser in the data, ahead of Biden for President ($100 million) and Donald J. Trump for President ($79 million). Blockratize Inc, the developer of the Polymarket platform, spent $24 million in 2026. Without the two, 2026 spending was still about $1.12 billion.
-- **Presidential campaigns.** In 2020 Biden for President spent $82 million and Donald J. Trump for President $79 million; in 2024 Harris Victory Fund spent $75 million, FF PAC $62 million and Harris for President $54 million.
+- **Presidential campaigns.** In 2020 Biden for President spent $82 million and Biden Victory Fund $16 million; Donald J. Trump for President spent $79 million and the Trump Make America Great Again Committee $37 million. In 2024 Harris Victory Fund spent $75 million, FF PAC $62 million and Harris for President $54 million; Donald J. Trump for President 2024 spent $32 million and Trump National Committee $28 million.
 - **India.** Election ads in India cost 3.8 billion rupees in 2024, the general election year. The Bharatiya Janata Party accounts for 26% of all Indian spending since 2020, the government's Central Bureau of Communication 13% and the Indian National Congress 9%.
 
 ## Data
